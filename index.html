@@ -4,10 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script type="text/javascript" src="app.js"></script>
     <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="app.js" defer></script>
+    
 </head>
 <body>
-    
+    <div id="book-input">
+        <button id="new-book" style="margin: .5em;">New Book</button>
+        <form id="register-book">
+            <h1>Enter Book Details</h1>
+            <div id="title-grp">
+                <label for="title">Title:</label>
+                <input name="title" id="title" type="text">
+            </div>
+            <div id="author-grp">
+                <label for="author">Author:</label>
+                <input name="author" id="author" type="text">
+            </div>
+            <div id="pages-grp">
+                <label for="pages">Pages:</label>
+                <input name="pages" id="pages" type="number">
+            </div>
+            <div id="buttons-grp">
+                <button id="cancel">Cancel</button>
+                <button id="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <div id="library">
+        <button id="show-library">Show Library</button>
+        <div id="books">
+            <h1>Books</h1>
+            <div class="book"></div>
+
+            <div class="book">
+                <button id="x">x</button>
+                <h1>Titleaaaaaaaa</h1>
+                <h2>Author</h2>
+                <h3>300</h3>
+                <h4>pages</h4>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

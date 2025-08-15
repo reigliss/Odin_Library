@@ -1,0 +1,152 @@
+:root {
+    font-size: 12px;
+    box-sizing: border-box;
+    margin: 1em;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    display: grid;
+    grid-template-rows: auto;
+    gap: 1em;
+}
+h1 {
+    font-family: "Helvetica";
+}
+
+button {
+    padding: 0em .2em;
+    background-color: peachpuff;
+    font-family: 'consolas';
+}
+button:hover {
+    background-color: bisque;
+    cursor: pointer;
+}
+
+#book-input {
+    display: flex;
+    align-items: flex-start;
+}
+#new-book {
+    display: inline-block;
+}
+#register-book {
+    background-color: burlywood;
+    border-radius: 1em;
+    padding: 1em;
+    /* margin: 0em 1em; */
+    gap: 1em 0em;
+    display: none;
+    flex-direction: column;
+    width: 400px;
+    /* display: none; */
+}
+#register-book > div {
+    display: flex;
+    flex-direction: row;
+}
+label {
+    margin: 0em 1em;
+    font-family: 'consolas';
+}
+input {
+    flex: 1;
+}
+
+#submit {
+    display: block;
+    justify-self: right;
+}
+#cancel {
+    justify-self: left;
+}
+#buttons-grp {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+
+#show-library {
+    width: 5.5em;
+    margin: 0px 0px .5em .2em;
+}
+#books {
+    display: none;
+    align-items: center;
+    justify-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: auto repeat(auto-fit, 200px);
+    /* grid-auto-rows: 200px; */
+    background-color: burlywood;
+    border-radius: 1em;
+    padding: 1em;
+    gap: 1em;
+}
+#books > h1 {
+    display: subgrid;
+    grid-column: 1 / -1;
+}
+.book {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    background-color: crimson;
+    min-height: 200px;
+    max-height: 300px;
+    width: 200px;
+    border-radius: 10px;
+    
+}
+.book > h1 {
+    font-size: 2.2em;
+    margin: .4em;
+    overflow-wrap: break-word;
+    width: 10em;
+    max-width: 80%;
+}
+.book > h2 {
+    /* font-size: 2.2em; */
+    margin: -.5em 1.3em;
+}
+.book > h3 {
+    align-self: center;
+    font-size: 9em;
+    width: fit-content;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    font-size: fit-content;
+    text-wrap: balance;
+    font-size: clamp(8em, 10%, 9em);
+}
+.book > h4 {
+    font-size: 1.6em;
+    margin: -1em 1em .5em 0px;
+    align-self: flex-end;
+}
+#x {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    height: 1em;
+    width: 1em;
+    color: maroon;
+    justify-content: center;
+    /* line-height: .6em; */
+    display: flex;
+    align-items: center;
+    position: absolute;
+    float: right;
+    text-align: center;
+    font-family: "Roboto mono";
+    /* padding: 10px 20px; */
+    margin: -.2em 0em 0em 0em;
+    padding: .5em;
+    font-size: 2em;
+    right: .2em;
+    align-self: flex-end;
+    top: .4em;
+}
