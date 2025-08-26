@@ -1,12 +1,14 @@
 var myLibrary = [];
 var book_cnt = 0;
 
-function Book(uuid, title, author, page_cnt, finished) {
-    this.uuid = uuid;
-    this.title = title;
-    this.author = author;
-    this.page_cnt = page_cnt;
-    this.finished = finished;
+class Book {
+    constructor(uuid, title, author, page_cnt, finished) {
+        this.uuid = uuid;
+        this.title = title;
+        this.author = author;
+        this.page_cnt = page_cnt;
+        this.finished = finished;
+    }
 }
 
 function addBookToLibrary(title, author, page_cnt, finished) {
